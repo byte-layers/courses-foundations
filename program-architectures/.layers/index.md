@@ -39,7 +39,7 @@ lesson: assets/architectures.scene.json
 step: poste-seul
 ```
 
-Une application se présente sous deux formes, et les deux noms reviendront dans la suite :
+Une application se présente sous deux formes, et ces deux noms reviennent souvent :
 
 | Nom | Ce que c'est |
 |---|---|
@@ -128,7 +128,7 @@ step: externes
 
 Un programme tenu par une autre organisation, dont on se sert à distance, est un **service externe**. Pour lui parler, l'appli Prêts passe par son **API** : le guichet qu'un programme ouvre aux autres programmes, avec la liste des demandes qu'il accepte. Vous n'avez rien à écrire ni à héberger. En contrepartie, vous dépendez de lui : prestataire en panne, plus de paiement par carte.
 
-> 💡 **Remarque.** La plupart de ces échanges passent aujourd'hui par le web. Comment, ce sera l'objet du module sur le réseau.
+> 💡 **Remarque.** La plupart de ces échanges passent aujourd'hui par le web, avec le protocole HTTP.
 
 ## Pour aller plus loin : services et micro-services
 

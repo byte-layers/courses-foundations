@@ -16,7 +16,7 @@ Un programme commence par un texte, que quelqu'un écrit ; le processeur, lui, n
 
 # Compilé ou interprété : du code source au programme qui tourne
 
-Dans le contenu sur les couches, vous avez vu le shell exécuter `hello.sh`, un petit fichier de texte, ligne après ligne. Ce contenu regarde comment un texte devient quelque chose que la machine exécute.
+Le shell exécute un script comme `hello.sh`, un petit fichier de texte, ligne après ligne ([L'ordinateur en couches](https://byte-layers.com/fr/bits/computer-layers)). Ce bit regarde comment un texte devient quelque chose que la machine exécute.
 
 ## Le code source et le code machine
 
@@ -51,7 +51,7 @@ Un programme qui lit du code source et fait ce qu'il dit, au fur et à mesure, s
 
 ## Compilé : un compilateur traduit tout, une fois
 
-En langage C, on procède autrement. Un programme, le **compilateur**, lit tout le code source `bonjour.c` et écrit un nouveau fichier, le **binaire** : les mêmes instructions, traduites en code machine. Cette traduction s'appelle compiler. Le compilateur est un programme comme un autre, que le shell lance : la commande `cc bonjour.c -o bonjour` de la scène, dont vous n'aurez pas besoin dans ce parcours.
+En langage C, on procède autrement. Un programme, le **compilateur**, lit tout le code source `bonjour.c` et écrit un nouveau fichier, le **binaire** : les mêmes instructions, traduites en code machine. Cette traduction s'appelle compiler. Le compilateur est un programme comme un autre, que le shell lance : la commande `cc bonjour.c -o bonjour` de la scène.
 
 ```scene
 lesson: assets/compile.scene.json
@@ -71,7 +71,7 @@ step: bytecode
 
 L'intérêt : le même `Bonjour.class` tourne sur Windows, macOS et Linux, chacun avec sa propre JVM. On compile une fois, et le résultat voyage. Pour écrire du Java, on installe le **JDK** (*Java Development Kit*), qui contient `javac` et la JVM.
 
-> 💡 **Remarque.** L'expression « machine virtuelle » sert aussi pour autre chose : un ordinateur complet simulé par un programme, que vous rencontrerez plus loin dans ce parcours. Ici, c'est seulement le programme qui lit le bytecode Java.
+> 💡 **Remarque.** L'expression « machine virtuelle » sert aussi pour autre chose : un ordinateur complet simulé par un programme. Ici, c'est seulement le programme qui lit le bytecode Java.
 
 ## Modifier le code source : ce qu'il faut refaire
 
@@ -106,7 +106,7 @@ step: runtime
 
 | Programme | Trajet | Runtime à installer |
 |---|---|---|
-| `hello.sh` | interprété | `bash` : déjà là sous Linux et macOS ; sous Windows, il arrive avec le terminal qu'installe le lab sur votre machine |
+| `hello.sh` | interprété | `bash` : déjà là sous Linux et macOS ; sous Windows, il arrive avec Git Bash |
 | `Bonjour.class` | compilé en bytecode | la JVM, installée avec le JDK |
 | `bonjour.js` | interprété | Node.js |
 | `bonjour` (binaire) | compilé en code machine | aucun : rien de plus que le système pour lequel il a été compilé |
@@ -115,7 +115,7 @@ step: runtime
 
 Le **JavaScript** est le langage des pages web : votre navigateur contient son propre interpréteur, qui fait réagir les boutons et les menus. **Node.js** est un autre runtime pour ce langage, qui l'exécute hors du navigateur, comme n'importe quel programme de votre machine.
 
-Le lab qui suit ce contenu vous fait installer un runtime et lancer votre premier programme : Node.js pour tout le monde, ou le JDK si votre parcours passe par Java.
+Pour installer un runtime et lancer un premier programme : [Votre poste de développeur : VS Code et un premier programme](https://byte-layers.com/fr/labs/dev-setup-lab).
 
 > 📖 [Qu'est-ce que JavaScript ? (MDN)](https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting/What_is_JavaScript) · [Introduction à Node.js (en anglais)](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs) · [Compiler et lancer un premier programme Java (Oracle, en anglais)](https://dev.java/learn/getting-started/) · [Les concepts de webpack (en anglais)](https://webpack.js.org/concepts/)
 
