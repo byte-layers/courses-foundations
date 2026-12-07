@@ -83,9 +83,9 @@ step: outils
 
 Le **support du langage** ne se voit pas comme une zone : il travaille dans la zone d'édition et le terminal. Dans VS Code, chaque langage (bash, Java, Python…) s'ajoute par une **extension**.
 
-## VS Code, l'éditeur de ce parcours
+## VS Code, l'éditeur des labs byte_layers
 
-Il existe beaucoup d'éditeurs de code. Ce parcours utilise **Visual Studio Code**, qu'on abrège en **VS Code** : il est gratuit, il fonctionne sous Windows, macOS et Linux, et il est très répandu dans les entreprises. Les labs du parcours expliquent comment l'installer.
+Il existe beaucoup d'éditeurs de code. Les labs byte_layers utilisent **Visual Studio Code**, qu'on abrège en **VS Code** : il est gratuit, il fonctionne sous Windows, macOS et Linux, et il est très répandu dans les entreprises. Son site explique comment l'installer.
 
 > 📖 [Visual Studio Code, documentation (en anglais)](https://code.visualstudio.com/docs) · [L'interface de VS Code (en anglais)](https://code.visualstudio.com/docs/getstarted/userinterface) · [Guide d'utilisation de TextEdit (Apple)](https://support.apple.com/fr-fr/guide/textedit/welcome/mac)
 
@@ -125,7 +125,7 @@ questions:
 - Un programme s'écrit en **texte brut** : un traitement de texte ajoute une mise en forme qui le rend illisible pour la machine.
 - Un **éditeur de texte** enregistre ce que vous tapez, sans mise en forme ; un **éditeur de code** fait de même et vous aide à écrire et à lancer le programme.
 - Les outils essentiels d'un **IDE** : l'explorateur du dossier ouvert, la zone d'édition, le terminal intégré et le support du langage (coloration, complétion, erreurs soulignées, lancement, débogage).
-- **VS Code** est l'éditeur de code de ce parcours.
+- **VS Code** est l'éditeur de code des labs byte_layers.
 
 Reste une question : ce texte, bien écrit et sans faute, la machine ne le comprend pas tel quel. Qui le lui traduit ? C'est l'objet du contenu [Compilé ou interprété](https://byte-layers.com/fr/bits/compiled-or-interpreted).
 
